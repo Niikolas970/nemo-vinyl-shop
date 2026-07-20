@@ -1,10 +1,22 @@
 import Container from '@/components/common/Container/Container';
 import SectionTitle from '@/components/common/SectionTitle/SectionTitle';
+import ProjectFilters from '@/components/project/ProjectFilters/ProjectFilters';
+import ProjectGrid from '@/components/project/ProjectGrid/ProjectGrid';
+import { completedProjects } from '@/data/completedProjects';
+import styles from './Gallery.module.scss';
 
 function Gallery() {
   return (
     <Container>
-      <SectionTitle eyebrow="Galería" title="Trabajos realizados" />
+      <SectionTitle
+        eyebrow="Galería"
+        title="Trabajos realizados"
+        description="Proyectos reales realizados por Nemo Vinyl Art para motos, carros, empresas y espacios."
+      />
+      <div className={styles.filters}>
+        <ProjectFilters />
+      </div>
+      <ProjectGrid projects={completedProjects} />
     </Container>
   );
 }

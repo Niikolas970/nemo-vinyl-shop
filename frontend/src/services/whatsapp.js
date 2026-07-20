@@ -29,3 +29,20 @@ export function getWhatsAppQuoteUrl(product, metros) {
 
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`;
 }
+
+export function buildProjectInquiryMessage({ titulo }) {
+  return [
+    'Hola Nemo Vinyl Art.',
+    '',
+    'Vi el trabajo:',
+    titulo,
+    '',
+    'Quiero algo similar. ¿Me pueden asesorar?',
+  ].join('\n');
+}
+
+export function getWhatsAppProjectUrl(project) {
+  const mensaje = buildProjectInquiryMessage({ titulo: project.titulo });
+
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`;
+}

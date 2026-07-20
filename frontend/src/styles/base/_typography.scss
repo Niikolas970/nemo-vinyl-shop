@@ -1,0 +1,51 @@
+@use '../abstracts' as *;
+
+body {
+  font-family: $font-primary;
+  font-size: $fs-base;
+  font-weight: $fw-regular;
+  color: $color-text-primary;
+  background-color: $color-bg;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: $fw-bold;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: $fs-3xl;
+
+  @include tablet {
+    font-size: $fs-2xl;
+  }
+
+  @include mobile {
+    font-size: $fs-xl;
+  }
+}
+
+h2 {
+  font-size: $fs-2xl;
+
+  @include tablet {
+    font-size: $fs-xl;
+  }
+
+  @include mobile {
+    font-size: $fs-lg;
+  }
+}
+
+h3 {
+  font-size: $fs-lg;
+}
+
+p {
+  color: $color-text-secondary;
+  line-height: 1.6;
+}

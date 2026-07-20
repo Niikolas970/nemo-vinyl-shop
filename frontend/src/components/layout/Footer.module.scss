@@ -1,0 +1,48 @@
+@use '@/styles/abstracts' as *;
+
+.footer {
+  border-top: 1px solid $color-border;
+  background-color: $color-bg-elevated;
+  padding-top: $space-xl;
+}
+
+.inner {
+  @include flex(row, flex-start, space-between);
+  padding-bottom: $space-lg;
+
+  @include mobile {
+    flex-direction: column;
+    gap: $space-md;
+  }
+}
+
+.brand {
+  font-weight: $fw-bold;
+  color: $color-text-primary;
+}
+
+.tagline {
+  margin-top: $space-xs;
+  max-width: 24rem;
+}
+
+.links {
+  @include flex(row, center, flex-start, $space-md);
+
+  a {
+    font-size: $fs-sm;
+    color: $color-text-secondary;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-brand-primary;
+    }
+  }
+}
+
+.copy {
+  text-align: center;
+  font-size: $fs-xs;
+  padding-block: $space-sm;
+  border-top: 1px solid $color-border;
+}

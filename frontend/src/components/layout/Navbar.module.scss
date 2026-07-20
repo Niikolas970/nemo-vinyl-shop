@@ -1,0 +1,26 @@
+@use '@/styles/abstracts' as *;
+
+.navbar {
+  @include mobile {
+    display: none;
+  }
+}
+
+.list {
+  @include flex(row, center, center, $space-lg);
+}
+
+.link {
+  font-size: $fs-sm;
+  font-weight: $fw-medium;
+  color: $color-text-secondary;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-text-primary;
+  }
+}
+
+.active {
+  color: $color-brand-primary;
+}

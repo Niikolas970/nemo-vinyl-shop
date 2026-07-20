@@ -1,0 +1,29 @@
+@use '@/styles/abstracts' as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+  margin-bottom: $space-lg;
+
+  &.center {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.eyebrow {
+  font-size: $fs-sm;
+  font-weight: $fw-semibold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $color-brand-primary;
+}
+
+.title {
+  margin: 0;
+}
+
+.description {
+  max-width: 42rem;
+}

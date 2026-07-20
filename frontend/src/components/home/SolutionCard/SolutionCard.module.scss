@@ -10,7 +10,7 @@
   height: 56px;
   margin-bottom: $space-md;
   border-radius: $radius-md;
-  background: linear-gradient(135deg, rgba($color-fucsia, 0.18), rgba($color-fucsia, 0.04));
+  background: linear-gradient(135deg, rgba($color-fucsia, $opacity-5), rgba($color-fucsia, $opacity-0));
   color: $color-brand-primary;
 }
 

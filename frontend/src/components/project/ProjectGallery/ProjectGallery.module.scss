@@ -34,7 +34,7 @@
   width: 40px;
   height: 40px;
   border-radius: $radius-full;
-  background-color: rgba($color-white-pure, 0.9);
+  background-color: rgba($color-white-pure, $opacity-10);
   border: 1px solid $color-border;
   color: $color-text-primary;
   box-shadow: $shadow-soft;

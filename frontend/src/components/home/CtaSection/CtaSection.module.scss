@@ -2,7 +2,7 @@
 
 .inner {
   text-align: center;
-  max-width: 42rem;
+  max-width: $max-width-prose;
 }
 
 .title {
@@ -10,6 +10,6 @@
 }
 
 .subtitle {
-  color: rgba($color-white-pure, 0.85);
+  color: rgba($color-white-pure, $opacity-9);
   margin-bottom: $space-lg;
 }

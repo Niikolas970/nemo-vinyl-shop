@@ -4,7 +4,7 @@
   display: inline-flex;
   width: fit-content;
   padding: 0.3rem 0.85rem;
-  border-radius: $radius-full;
+  border-radius: $radius-pill;
   font-size: $fs-xs;
   font-weight: $fw-semibold;
   background-color: $color-bone-alt;
@@ -12,31 +12,31 @@
 }
 
 .badge--success {
-  color: #1f7a4d;
-  background-color: rgba(#1f7a4d, 0.1);
+  color: $color-success;
+  background-color: rgba($color-success, $opacity-tint);
 }
 
 .badge--warning {
-  color: #a8690f;
-  background-color: rgba(#a8690f, 0.1);
+  color: $color-warning;
+  background-color: rgba($color-warning, $opacity-tint);
 }
 
 .badge--danger {
-  color: #b3312c;
-  background-color: rgba(#b3312c, 0.1);
+  color: $color-danger;
+  background-color: rgba($color-danger, $opacity-tint);
 }
 
 .tag {
   font-size: $fs-xs;
   padding: 0.3rem 0.7rem;
-  border-radius: $radius-full;
+  border-radius: $radius-pill;
   background-color: $color-bone-alt;
   color: $color-text-secondary;
 }
 
 .chip {
   padding: 0.55rem $space-md;
-  border-radius: $radius-full;
+  border-radius: $radius-pill;
   font-size: $fs-sm;
   font-weight: $fw-medium;
   color: $color-text-secondary;

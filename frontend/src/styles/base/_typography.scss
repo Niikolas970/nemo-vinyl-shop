@@ -7,8 +7,8 @@ body {
   color: $color-text-primary;
   background-color: $color-bg;
   background-image:
-    radial-gradient(48% 40% at 88% 4%, rgba($color-fucsia, 0.06), transparent),
-    radial-gradient(48% 40% at 6% 96%, rgba($color-purple, 0.05), transparent);
+    radial-gradient(48% 40% at 88% 4%, rgba($color-fucsia, $opacity-2), transparent),
+    radial-gradient(48% 40% at 6% 96%, rgba($color-purple, $opacity-1), transparent);
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
@@ -18,8 +18,8 @@ h2,
 h3,
 h4 {
   font-weight: $fw-bold;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  line-height: $lh-tight;
+  letter-spacing: $ls-tight;
 }
 
 h1 {
@@ -52,5 +52,5 @@ h3 {
 
 p {
   color: $color-text-secondary;
-  line-height: 1.6;
+  line-height: $lh-relaxed;
 }

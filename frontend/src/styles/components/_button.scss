@@ -5,16 +5,12 @@
   align-items: center;
   justify-content: center;
   gap: $space-xs;
-  padding: 0.9rem 2rem;
+  padding: 0.9rem $space-7;
   font-size: $fs-sm;
   font-weight: $fw-semibold;
   letter-spacing: 0.01em;
-  border-radius: $radius-full;
-  transition:
-    transform $transition-fast,
-    box-shadow $transition-fast,
-    background-color $transition-fast,
-    border-color $transition-fast;
+  border-radius: $radius-pill;
+  @include transition(transform box-shadow background-color border-color, $transition-fast);
   white-space: nowrap;
 
   &:hover {

@@ -1,3 +1,5 @@
+@use '@/styles/abstracts' as *;
+
 .container {
-  max-width: 42rem;
+  max-width: $max-width-prose;
 }

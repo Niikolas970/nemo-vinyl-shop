@@ -39,7 +39,7 @@
   border-radius: $radius-full;
   font-size: $fs-xs;
   font-weight: $fw-semibold;
-  background-color: rgba($color-white-pure, 0.9);
+  background-color: rgba($color-white-pure, $opacity-10);
   color: $color-text-primary;
 }
 

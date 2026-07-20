@@ -1,3 +1,4 @@
+@use 'sass:list';
 @use 'variables' as *;
 @use 'breakpoints' as *;
 
@@ -22,10 +23,35 @@
   gap: $gap;
 }
 
+@mixin flex-center($gap: 0) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $gap;
+}
+
+@mixin flex-between($align: center, $gap: 0) {
+  display: flex;
+  align-items: $align;
+  justify-content: space-between;
+  gap: $gap;
+}
+
+// Uso: @include transition(transform box-shadow);
+@mixin transition($properties: transform, $duration: $transition-normal) {
+  $list: ();
+
+  @each $property in $properties {
+    $list: list.append($list, $property $duration, comma);
+  }
+
+  transition: $list;
+}
+
 @mixin glass {
-  background: rgba($color-white-pure, 0.72);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: rgba($color-white-pure, $opacity-8);
+  backdrop-filter: blur($blur-md);
+  -webkit-backdrop-filter: blur($blur-md);
   border: 1px solid $color-border;
 }
 
@@ -44,6 +70,11 @@
   }
 }
 
+// Alias semántico de @include container.
+@mixin responsive-container {
+  @include container;
+}
+
 @mixin section-spacing {
   padding-block: $space-2xl;
 
@@ -57,13 +88,13 @@
 }
 
 // Animaciones de entrada. Las keyframes viven en styles/base/_global.scss.
-@mixin fade-in-up($duration: 700ms, $delay: 0ms) {
+@mixin fade-in-up($duration: $duration-slower, $delay: 0ms) {
   opacity: 0;
   animation: fadeInUp $duration ease forwards;
   animation-delay: $delay;
 }
 
-@mixin fade-in($duration: 700ms, $delay: 0ms) {
+@mixin fade-in($duration: $duration-slower, $delay: 0ms) {
   opacity: 0;
   animation: fadeIn $duration ease forwards;
   animation-delay: $delay;
@@ -72,6 +103,11 @@
 @mixin surface-base {
   background-color: $color-surface;
   border: 1px solid $color-border;
+}
+
+// Alias semántico de @include surface-base.
+@mixin surface {
+  @include surface-base;
 }
 
 @mixin hover-lift {

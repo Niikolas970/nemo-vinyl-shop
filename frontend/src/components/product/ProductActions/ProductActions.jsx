@@ -1,26 +1,48 @@
+import { useState } from 'react';
 import { LuMessageCircle, LuShoppingBag } from 'react-icons/lu';
 import Button from '@/components/common/Button/Button';
 import QuantitySelector from '@/components/common/QuantitySelector/QuantitySelector';
+import { getWhatsAppQuoteUrl } from '@/services/whatsapp';
+import { formatPrice } from '@/utils/formatPrice';
 import styles from './ProductActions.module.scss';
 
-const WHATSAPP_QUOTE_URL = 'https://wa.me/573133439887';
-
 function ProductActions({ product }) {
+  const [metros, setMetros] = useState(1);
+  const total = product.precioPorMetro * metros;
+
   return (
     <div className={styles.actions}>
-      <div className={styles.selectorGroup}>
-        <span className={styles.label}>Cantidad</span>
-        <QuantitySelector />
+      <div className={styles.breakdown}>
+        <div className={styles.row}>
+          <span>Precio por metro</span>
+          <strong>{formatPrice(product.precioPorMetro)}</strong>
+        </div>
+
+        <div className={styles.row}>
+          <span>Cantidad</span>
+          <QuantitySelector defaultValue={metros} onChange={setMetros} />
+        </div>
+
+        <div className={styles.total}>
+          <span>Precio aproximado</span>
+          <strong>{formatPrice(total)}</strong>
+        </div>
       </div>
 
       <div className={styles.buttons}>
-        <Button as="a" href={WHATSAPP_QUOTE_URL} target="_blank" rel="noreferrer" variant="primary">
+        <Button
+          as="a"
+          href={getWhatsAppQuoteUrl(product, metros)}
+          target="_blank"
+          rel="noreferrer"
+          variant="primary"
+        >
           <LuMessageCircle /> Cotizar por WhatsApp
         </Button>
 
         {product.mercadoLibre ? (
           <Button as="a" href={product.mercadoLibre} target="_blank" rel="noreferrer" variant="secondary">
-            <LuShoppingBag /> Comprar en MercadoLibre
+            <LuShoppingBag /> Ver en MercadoLibre
           </Button>
         ) : (
           <Button variant="secondary" disabled>

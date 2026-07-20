@@ -7,6 +7,7 @@
 }
 
 .mainImage {
+  position: relative;
   @include flex(row, center, center);
   aspect-ratio: 1 / 1;
   border-radius: $radius-lg;
@@ -23,6 +24,33 @@
 
 .placeholderIcon {
   color: $color-gray-300;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  @include flex(row, center, center);
+  width: 40px;
+  height: 40px;
+  border-radius: $radius-full;
+  background-color: rgba($color-white-pure, 0.9);
+  border: 1px solid $color-border;
+  color: $color-text-primary;
+  box-shadow: $shadow-soft;
+  transition: background-color $transition-fast;
+
+  &:hover {
+    background-color: $color-white-pure;
+  }
+}
+
+.prev {
+  left: $space-sm;
+}
+
+.next {
+  right: $space-sm;
 }
 
 .thumbnails {

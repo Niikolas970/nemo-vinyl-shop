@@ -3,6 +3,8 @@ import Container from '@/components/common/Container/Container';
 import ProductGallery from '@/components/product/ProductGallery/ProductGallery';
 import ProductInfo from '@/components/product/ProductInfo/ProductInfo';
 import ProductActions from '@/components/product/ProductActions/ProductActions';
+import IdealFor from '@/components/product/IdealFor/IdealFor';
+import TrustBadges from '@/components/product/TrustBadges/TrustBadges';
 import RelatedProducts from '@/components/product/RelatedProducts/RelatedProducts';
 import { getProductBySlug, getRelatedProducts } from '@/data/products';
 import styles from './Product.module.scss';
@@ -31,6 +33,8 @@ function Product() {
         </div>
       </div>
 
+      <IdealFor aplicaciones={product.aplicaciones} />
+      <TrustBadges />
       <RelatedProducts products={relatedProducts} />
     </Container>
   );

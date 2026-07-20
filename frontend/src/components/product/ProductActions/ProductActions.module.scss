@@ -5,22 +5,39 @@
   flex-direction: column;
   gap: $space-md;
   margin-top: $space-md;
-  padding-top: $space-md;
-  border-top: 1px solid $color-border;
+  padding: $space-md;
+  border-radius: $radius-lg;
+  background-color: $color-bone-alt;
+  border: 1px solid $color-border;
 }
 
-.selectorGroup {
+.breakdown {
   display: flex;
   flex-direction: column;
-  gap: $space-xs;
+  gap: $space-sm;
 }
 
-.label {
-  font-size: $fs-xs;
-  font-weight: $fw-semibold;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+.row {
+  @include flex(row, center, space-between);
+  font-size: $fs-sm;
   color: $color-text-secondary;
+
+  strong {
+    color: $color-text-primary;
+    font-weight: $fw-semibold;
+  }
+}
+
+.total {
+  @include flex(row, center, space-between);
+  padding-top: $space-sm;
+  border-top: 1px solid $color-border;
+  font-size: $fs-md;
+
+  strong {
+    font-size: $fs-lg;
+    color: $color-brand-primary;
+  }
 }
 
 .buttons {

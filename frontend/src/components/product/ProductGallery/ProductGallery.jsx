@@ -1,18 +1,48 @@
 import { useState } from 'react';
-import { LuImage } from 'react-icons/lu';
+import { LuImage, LuChevronLeft, LuChevronRight } from 'react-icons/lu';
 import styles from './ProductGallery.module.scss';
 
 function ProductGallery({ images = [], alt }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const activeImage = images[activeIndex];
+  const hasMultiple = images.length > 1;
+
+  const goTo = (index) => {
+    setActiveIndex((index + images.length) % images.length);
+  };
 
   return (
     <div className={styles.gallery}>
       <div className={styles.mainImage}>
-        {activeImage ? <img src={activeImage} alt={alt} /> : <LuImage size={48} className={styles.placeholderIcon} />}
+        {activeImage ? (
+          <img src={activeImage} alt={alt} />
+        ) : (
+          <LuImage size={48} className={styles.placeholderIcon} />
+        )}
+
+        {hasMultiple && (
+          <>
+            <button
+              type="button"
+              className={`${styles.arrow} ${styles.prev}`}
+              onClick={() => goTo(activeIndex - 1)}
+              aria-label="Imagen anterior"
+            >
+              <LuChevronLeft size={20} />
+            </button>
+            <button
+              type="button"
+              className={`${styles.arrow} ${styles.next}`}
+              onClick={() => goTo(activeIndex + 1)}
+              aria-label="Imagen siguiente"
+            >
+              <LuChevronRight size={20} />
+            </button>
+          </>
+        )}
       </div>
 
-      {images.length > 1 && (
+      {hasMultiple && (
         <div className={styles.thumbnails}>
           {images.map((image, index) => (
             <button

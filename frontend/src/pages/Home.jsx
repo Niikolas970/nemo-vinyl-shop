@@ -1,10 +1,16 @@
-import Container from '@/components/common/Container/Container';
+import Hero from '@/components/home/Hero/Hero';
+import SolutionsSection from '@/components/home/SolutionsSection/SolutionsSection';
+import ServicesHighlight from '@/components/home/ServicesHighlight/ServicesHighlight';
+import CtaSection from '@/components/home/CtaSection/CtaSection';
 
 function Home() {
   return (
-    <Container>
-      <h1>Nemo Vinyl Art</h1>
-    </Container>
+    <>
+      <Hero />
+      <SolutionsSection />
+      <ServicesHighlight />
+      <CtaSection />
+    </>
   );
 }
 

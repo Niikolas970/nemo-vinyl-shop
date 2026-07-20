@@ -1,0 +1,21 @@
+@use '@/styles/abstracts' as *;
+
+.section {
+  @include section-spacing;
+  background: linear-gradient(135deg, $color-fucsia-dark, $color-purple 85%);
+}
+
+.inner {
+  text-align: center;
+  max-width: 42rem;
+}
+
+.title {
+  color: $color-white-pure;
+  margin-bottom: $space-sm;
+}
+
+.subtitle {
+  color: rgba($color-white-pure, 0.85);
+  margin-bottom: $space-lg;
+}

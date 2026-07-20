@@ -1,0 +1,85 @@
+@use '@/styles/abstracts' as *;
+
+.card {
+  @include hover-lift;
+  display: flex;
+  flex-direction: column;
+  border-radius: $radius-lg;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  box-shadow: $shadow-soft;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  @include flex(row, center, center);
+  aspect-ratio: 4 / 3;
+  background-color: $color-bone-alt;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholderIcon {
+  color: $color-gray-300;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+  padding: $space-md;
+}
+
+.category {
+  font-size: $fs-xs;
+  font-weight: $fw-semibold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $color-brand-primary;
+}
+
+.title {
+  font-size: $fs-md;
+  margin: 0;
+}
+
+.price {
+  font-weight: $fw-bold;
+  color: $color-text-primary;
+}
+
+.unit {
+  font-weight: $fw-regular;
+  font-size: $fs-sm;
+  color: $color-text-secondary;
+}
+
+.tags {
+  @include flex(row, center, flex-start, $space-xs);
+  flex-wrap: wrap;
+  margin-top: $space-xs;
+}
+
+.tag {
+  font-size: $fs-xs;
+  padding: 0.3rem 0.7rem;
+  border-radius: $radius-full;
+  background-color: $color-bone-alt;
+  color: $color-text-secondary;
+}
+
+.cta {
+  margin-top: $space-sm;
+  font-size: $fs-sm;
+  font-weight: $fw-semibold;
+  color: $color-brand-primary;
+  transition: opacity $transition-fast;
+
+  &:hover {
+    opacity: 0.75;
+  }
+}

@@ -1,13 +1,19 @@
 @use '@/styles/abstracts' as *;
 
 .navbar {
+  @include flex(row, center, flex-end, $space-lg);
+}
+
+.list {
+  @include flex(row, center, center, $space-lg);
+
   @include mobile {
     display: none;
   }
 }
 
-.list {
-  @include flex(row, center, center, $space-lg);
+.cta {
+  padding: 0.65rem 1.5rem;
 }
 
 .link {

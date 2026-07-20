@@ -40,6 +40,25 @@
   }
 }
 
+.social {
+  @include flex(row, center, flex-start, $space-sm);
+
+  a {
+    @include flex(row, center, center);
+    width: 40px;
+    height: 40px;
+    border-radius: $radius-full;
+    border: 1px solid $color-border;
+    color: $color-text-secondary;
+    transition: color $transition-fast, border-color $transition-fast;
+
+    &:hover {
+      color: $color-brand-primary;
+      border-color: $color-brand-primary;
+    }
+  }
+}
+
 .copy {
   text-align: center;
   font-size: $fs-xs;

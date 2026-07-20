@@ -2,31 +2,35 @@
 // Paleta de marca — Nemo Vinyl Art
 // ==========================================================================
 
-// Base
-$color-black: #0a0a0a;
-$color-black-soft: #121214;
-$color-gray-900: #1c1c1e;
-$color-gray-700: #2c2c2e;
-$color-gray-500: #48484a;
-$color-gray-300: #8e8e93;
-$color-white: #f5f5f7;
+// Base — hueso cálido premium (nunca blanco puro)
+$color-bone: #f8f6f3;
+$color-bone-alt: #f1efea;
 $color-white-pure: #ffffff;
+
+$color-ink: #17161a;
+$color-gray-900: #232228;
+$color-gray-700: #4a4850;
+$color-gray-500: #6e6c74;
+$color-gray-300: #9c9aa1;
+$color-gray-200: #e4e1da;
 
 // Marca
 $color-fucsia: #ff2e88;
 $color-fucsia-dark: #c4126a;
 $color-fucsia-light: #ff6bab;
 
-$color-silver: #c3c4cc;
-$color-silver-dark: #8f9099;
+$color-purple: #6d3bd6;
+
+$color-silver: #8f9099;
+$color-silver-dark: #6e6c74;
 
 // Semánticos
-$color-bg: $color-black;
-$color-bg-elevated: $color-black-soft;
-$color-surface: $color-gray-900;
-$color-border: rgba($color-white, 0.08);
-$color-text-primary: $color-white;
-$color-text-secondary: $color-gray-300;
+$color-bg: $color-bone;
+$color-bg-elevated: $color-white-pure;
+$color-surface: $color-white-pure;
+$color-border: rgba($color-ink, 0.08);
+$color-text-primary: $color-ink;
+$color-text-secondary: $color-gray-500;
 $color-brand-primary: $color-fucsia;
 $color-brand-secondary: $color-silver;
 
@@ -63,10 +67,10 @@ $radius-md: 14px;
 $radius-lg: 24px;
 $radius-full: 999px;
 
-// Sombras
-$shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.35);
-$shadow-elevated: 0 20px 60px rgba(0, 0, 0, 0.5);
-$shadow-brand-glow: 0 0 40px rgba($color-fucsia, 0.25);
+// Sombras — suaves, nunca duras sobre fondo claro
+$shadow-soft: 0 4px 20px rgba($color-ink, 0.06);
+$shadow-elevated: 0 20px 50px rgba($color-ink, 0.12);
+$shadow-brand-glow: 0 0 40px rgba($color-fucsia, 0.18);
 
 // Transiciones
 $transition-fast: 150ms ease;

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { LuInstagram, LuFacebook, LuMail, LuShoppingBag, LuClock, LuMapPin } from 'react-icons/lu';
+import { LuInstagram, LuMail, LuShoppingBag, LuClock, LuMapPin } from 'react-icons/lu';
+import { FaTiktok } from "react-icons/fa6";
 import { FaWhatsapp } from 'react-icons/fa6';
 import Container from '@/components/common/Container/Container';
 import { businessInfo } from '@/data/businessInfo';
@@ -7,8 +8,8 @@ import styles from './Footer.module.scss';
 
 const socialLinks = [
   { href: 'https://wa.me/573133439887', label: 'WhatsApp', icon: FaWhatsapp },
-  { href: 'https://instagram.com', label: 'Instagram', icon: LuInstagram },
-  { href: 'https://facebook.com', label: 'Facebook', icon: LuFacebook },
+  { href: 'https://www.instagram.com/nemovinylart?igsh=MXUwNnE2amh1cHB3ZA==', label: 'Instagram', icon: LuInstagram },
+  { href: 'https://www.tiktok.com/@nemo.vinyl.art?_r=1&_t=ZS-98CU9MNz6zl', label: 'Facebook', icon: FaTiktok },
   { href: `mailto:${businessInfo.correo}`, label: 'Correo', icon: LuMail },
 ];
 
@@ -46,7 +47,7 @@ function Footer() {
               <Icon size={20} />
             </a>
           ))}
-          <a href="https://mercadolibre.com.co" target="_blank" rel="noreferrer" aria-label="MercadoLibre">
+          <a href="https://listado.mercadolibre.com.co/_CustId_1559114525?item_id=MCO3915522046&category_id=MCO402996&seller_id=1559114525&client=recoview-selleritems&recos_listing=true#origin=vip&component=sellerData&typeSeller=classic" target="_blank" rel="noreferrer" aria-label="MercadoLibre">
             <LuShoppingBag size={20} />
           </a>
         </div>

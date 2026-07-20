@@ -14,7 +14,7 @@ function TestimonialCard({ nombre, ciudad, comentario, calificacion, imagen }) {
 
       <div className={styles.author}>
         {imagen ? (
-          <img src={imagen} alt={nombre} className={styles.avatar} />
+          <img src={imagen} alt={nombre} className={styles.avatar} loading="lazy" decoding="async" />
         ) : (
           <LuUser size={20} className={styles.avatarIcon} />
         )}

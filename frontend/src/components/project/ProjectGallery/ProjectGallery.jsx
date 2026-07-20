@@ -51,7 +51,7 @@ function ProjectGallery({ images = [], alt }) {
               className={index === activeIndex ? `${styles.thumbnail} ${styles.active}` : styles.thumbnail}
               onClick={() => setActiveIndex(index)}
             >
-              <img src={image} alt={`${alt} ${index + 1}`} />
+              <img src={image} alt={`${alt} ${index + 1}`} loading="lazy" decoding="async" />
             </button>
           ))}
         </div>

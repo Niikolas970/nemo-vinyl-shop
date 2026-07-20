@@ -9,11 +9,19 @@ function ProjectComparison({ before, after, alt }) {
     <div className={styles.comparison}>
       <div className={styles.frame}>
         <div className={styles.imageBase}>
-          {after ? <img src={after} alt={`${alt} - después`} /> : <LuImage size={48} className={styles.placeholderIcon} />}
+          {after ? (
+            <img src={after} alt={`${alt} - después`} loading="lazy" decoding="async" />
+          ) : (
+            <LuImage size={48} className={styles.placeholderIcon} />
+          )}
         </div>
 
         <div className={styles.imageOverlay} style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}>
-          {before ? <img src={before} alt={`${alt} - antes`} /> : <LuImage size={48} className={styles.placeholderIcon} />}
+          {before ? (
+            <img src={before} alt={`${alt} - antes`} loading="lazy" decoding="async" />
+          ) : (
+            <LuImage size={48} className={styles.placeholderIcon} />
+          )}
         </div>
 
         <span className={`${styles.label} ${styles.labelBefore}`}>Antes</span>

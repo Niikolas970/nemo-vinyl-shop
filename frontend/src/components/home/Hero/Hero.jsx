@@ -27,7 +27,13 @@ function Hero() {
           </div>
         </div>
         <div className={styles.imageWrapper}>
-          <img src={heroImage} alt="Nemo Vinyl Art" className={styles.image} />
+          <img
+            src={heroImage}
+            alt="Nemo Vinyl Art"
+            className={styles.image}
+            fetchpriority="high"
+            decoding="async"
+          />
         </div>
       </Container>
     </section>

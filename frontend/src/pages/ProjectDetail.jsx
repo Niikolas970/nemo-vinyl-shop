@@ -1,5 +1,6 @@
 import { useParams } from 'react-router-dom';
 import Container from '@/components/common/Container/Container';
+import Seo from '@/components/common/Seo/Seo';
 import ProjectGallery from '@/components/project/ProjectGallery/ProjectGallery';
 import ProjectComparison from '@/components/project/ProjectComparison/ProjectComparison';
 import ProjectInfo from '@/components/project/ProjectInfo/ProjectInfo';
@@ -27,6 +28,13 @@ function ProjectDetail() {
 
   return (
     <Container>
+      <Seo
+        title={`${project.titulo} | Nemo Vinyl Art`}
+        description={project.descripcion}
+        path={`/trabajos/${project.slug}`}
+        image={project.imagenes?.[0]}
+      />
+
       <div className={styles.layout}>
         {hasComparison ? (
           <ProjectComparison before={project.antes} after={project.despues} alt={project.titulo} />

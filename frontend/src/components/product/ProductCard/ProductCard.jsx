@@ -13,7 +13,11 @@ function ProductCard({ product }) {
   return (
     <article className={`card card--interactive ${styles.card}`}>
       <div className={styles.imageWrapper}>
-        {image ? <img src={image} alt={nombre} className={styles.image} /> : <LuImage size={32} className={styles.placeholderIcon} />}
+        {image ? (
+          <img src={image} alt={nombre} className={styles.image} loading="lazy" decoding="async" />
+        ) : (
+          <LuImage size={32} className={styles.placeholderIcon} />
+        )}
       </div>
 
       <div className={styles.body}>

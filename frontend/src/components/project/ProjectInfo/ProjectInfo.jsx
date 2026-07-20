@@ -17,7 +17,7 @@ function ProjectInfo({ project }) {
       {materiales?.length > 0 && (
         <ul className={styles.tags}>
           {materiales.map((material) => (
-            <li key={material} className={styles.tag}>
+            <li key={material} className="tag">
               {material}
             </li>
           ))}

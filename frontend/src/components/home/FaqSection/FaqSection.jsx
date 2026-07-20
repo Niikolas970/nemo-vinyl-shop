@@ -6,7 +6,7 @@ import styles from './FaqSection.module.scss';
 
 function FaqSection() {
   return (
-    <section className={styles.section}>
+    <section className="section">
       <Container className={styles.container}>
         <SectionTitle
           eyebrow="Preguntas frecuentes"

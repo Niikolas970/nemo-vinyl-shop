@@ -6,7 +6,7 @@ import styles from './TestimonialsSection.module.scss';
 
 function TestimonialsSection() {
   return (
-    <section className={styles.section}>
+    <section className="section section--light">
       <Container>
         <SectionTitle eyebrow="Testimonios" title="Lo que dicen nuestros clientes" align="center" />
         <div className={styles.grid}>

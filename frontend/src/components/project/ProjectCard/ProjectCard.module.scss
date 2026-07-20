@@ -1,12 +1,8 @@
 @use '@/styles/abstracts' as *;
 
 .card {
-  @include hover-lift;
   display: flex;
   flex-direction: column;
-  border-radius: $radius-lg;
-  background-color: $color-surface;
-  border: 1px solid $color-border;
   box-shadow: $shadow-soft;
   overflow: hidden;
 }

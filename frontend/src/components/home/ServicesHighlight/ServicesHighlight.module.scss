@@ -1,7 +1,6 @@
 @use '@/styles/abstracts' as *;
 
 .section {
-  @include section-spacing;
   background-color: $color-bg-elevated;
 }
 

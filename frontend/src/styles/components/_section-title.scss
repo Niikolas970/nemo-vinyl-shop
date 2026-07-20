@@ -1,18 +1,18 @@
 @use '@/styles/abstracts' as *;
 
-.wrapper {
+.section-title {
   display: flex;
   flex-direction: column;
   gap: $space-xs;
   margin-bottom: $space-lg;
 
-  &.center {
+  &.section-title--center {
     align-items: center;
     text-align: center;
   }
 }
 
-.eyebrow {
+.section-title__eyebrow {
   font-size: $fs-sm;
   font-weight: $fw-semibold;
   letter-spacing: 0.12em;
@@ -20,10 +20,10 @@
   color: $color-brand-primary;
 }
 
-.title {
+.section-title__title {
   margin: 0;
 }
 
-.description {
+.section-title__description {
   max-width: 42rem;
 }

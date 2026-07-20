@@ -1,0 +1,35 @@
+@use '@/styles/abstracts' as *;
+
+.shadow {
+  box-shadow: $shadow-soft;
+}
+
+.shadow-lg {
+  box-shadow: $shadow-elevated;
+}
+
+.radius {
+  border-radius: $radius-md;
+}
+
+.radius-lg {
+  border-radius: $radius-lg;
+}
+
+.surface {
+  @include surface-base;
+}
+
+.glass {
+  @include glass;
+}
+
+.fade {
+  @include fade-in;
+}
+
+.divider {
+  height: 1px;
+  border: none;
+  background-color: $color-border;
+}

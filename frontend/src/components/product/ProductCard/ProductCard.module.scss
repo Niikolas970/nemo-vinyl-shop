@@ -1,12 +1,8 @@
 @use '@/styles/abstracts' as *;
 
 .card {
-  @include hover-lift;
   display: flex;
   flex-direction: column;
-  border-radius: $radius-lg;
-  background-color: $color-surface;
-  border: 1px solid $color-border;
   box-shadow: $shadow-soft;
   overflow: hidden;
 }
@@ -62,14 +58,6 @@
   @include flex(row, center, flex-start, $space-xs);
   flex-wrap: wrap;
   margin-top: $space-xs;
-}
-
-.tag {
-  font-size: $fs-xs;
-  padding: 0.3rem 0.7rem;
-  border-radius: $radius-full;
-  background-color: $color-bone-alt;
-  color: $color-text-secondary;
 }
 
 .cta {

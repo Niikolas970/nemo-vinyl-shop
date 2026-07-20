@@ -11,7 +11,7 @@ function SearchBar({ placeholder = 'Buscar productos...', onChange }) {
   };
 
   return (
-    <label className={styles.wrapper}>
+    <label className={`surface ${styles.wrapper}`}>
       <LuSearch size={18} className={styles.icon} />
       <input
         type="text"

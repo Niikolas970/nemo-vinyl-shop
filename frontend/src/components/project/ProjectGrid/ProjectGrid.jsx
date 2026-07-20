@@ -1,13 +1,12 @@
 import ProjectCard from '@/components/project/ProjectCard/ProjectCard';
-import styles from './ProjectGrid.module.scss';
 
 function ProjectGrid({ projects }) {
   if (!projects?.length) {
-    return <p className={styles.empty}>No hay trabajos para mostrar.</p>;
+    return <p className="text-center mt-lg mb-lg">No hay trabajos para mostrar.</p>;
   }
 
   return (
-    <div className={styles.grid}>
+    <div className="grid-3">
       {projects.map((project) => (
         <ProjectCard key={project.id} project={project} />
       ))}

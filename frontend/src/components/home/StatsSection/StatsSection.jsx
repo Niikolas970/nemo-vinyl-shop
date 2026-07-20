@@ -4,7 +4,7 @@ import styles from './StatsSection.module.scss';
 
 function StatsSection() {
   return (
-    <section className={styles.section}>
+    <section className={`section--light ${styles.section}`}>
       <Container>
         <div className={styles.grid}>
           {stats.map((stat) => (

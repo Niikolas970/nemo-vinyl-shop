@@ -1,6 +1,6 @@
 @use '@/styles/abstracts' as *;
 
-.button {
+.btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -10,7 +10,11 @@
   font-weight: $fw-semibold;
   letter-spacing: 0.01em;
   border-radius: $radius-full;
-  transition: transform $transition-fast, box-shadow $transition-fast, background-color $transition-fast, border-color $transition-fast;
+  transition:
+    transform $transition-fast,
+    box-shadow $transition-fast,
+    background-color $transition-fast,
+    border-color $transition-fast;
   white-space: nowrap;
 
   &:hover {
@@ -22,13 +26,13 @@
   }
 }
 
-.primary {
+.btn--primary {
   background: linear-gradient(135deg, $color-fucsia, $color-fucsia-dark);
   color: $color-white-pure;
   box-shadow: $shadow-brand-glow;
 }
 
-.secondary {
+.btn--secondary {
   background: transparent;
   color: $color-text-primary;
   border: 1px solid $color-silver-dark;
@@ -38,7 +42,7 @@
   }
 }
 
-.ghost {
+.btn--ghost {
   background: transparent;
   color: $color-text-secondary;
 

@@ -11,7 +11,7 @@ function ProductCard({ product }) {
   const image = imagenes?.[0];
 
   return (
-    <article className={styles.card}>
+    <article className={`card card--interactive ${styles.card}`}>
       <div className={styles.imageWrapper}>
         {image ? <img src={image} alt={nombre} className={styles.image} /> : <LuImage size={32} className={styles.placeholderIcon} />}
       </div>
@@ -26,7 +26,7 @@ function ProductCard({ product }) {
         {aplicaciones?.length > 0 && (
           <ul className={styles.tags}>
             {aplicaciones.map((slugApp) => (
-              <li key={slugApp} className={styles.tag}>
+              <li key={slugApp} className="tag">
                 {getLabel(applications, slugApp)}
               </li>
             ))}

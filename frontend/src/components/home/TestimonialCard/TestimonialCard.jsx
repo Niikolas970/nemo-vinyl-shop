@@ -3,7 +3,7 @@ import styles from './TestimonialCard.module.scss';
 
 function TestimonialCard({ nombre, ciudad, comentario, calificacion, imagen }) {
   return (
-    <article className={styles.card}>
+    <article className={`card card--interactive ${styles.card}`}>
       <div className={styles.stars}>
         {Array.from({ length: 5 }).map((_, index) => (
           <LuStar key={index} size={16} className={index < calificacion ? styles.filled : styles.empty} />

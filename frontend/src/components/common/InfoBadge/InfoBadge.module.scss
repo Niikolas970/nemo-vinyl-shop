@@ -4,8 +4,6 @@
   @include flex(row, center, flex-start, $space-xs);
   padding: $space-sm $space-md;
   border-radius: $radius-md;
-  background-color: $color-surface;
-  border: 1px solid $color-border;
   font-size: $fs-sm;
   font-weight: $fw-medium;
   color: $color-text-primary;

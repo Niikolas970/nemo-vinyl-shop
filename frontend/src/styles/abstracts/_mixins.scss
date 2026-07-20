@@ -69,6 +69,11 @@
   animation-delay: $delay;
 }
 
+@mixin surface-base {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+}
+
 @mixin hover-lift {
   transition: transform $transition-base, box-shadow $transition-base, border-color $transition-base;
 

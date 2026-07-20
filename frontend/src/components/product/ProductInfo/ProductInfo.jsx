@@ -5,6 +5,12 @@ import { getLabel } from '@/utils/getLabel';
 import { formatPrice } from '@/utils/formatPrice';
 import styles from './ProductInfo.module.scss';
 
+const badgeVariants = {
+  disponible: 'badge--success',
+  'bajo-pedido': 'badge--warning',
+  agotado: 'badge--danger',
+};
+
 function ProductInfo({ product }) {
   const { nombre, categoria, descripcion, precioPorMetro, aplicaciones, material, disponibilidad, especificaciones } = product;
 
@@ -17,7 +23,7 @@ function ProductInfo({ product }) {
         {formatPrice(precioPorMetro)} <span className={styles.unit}>/ metro</span>
       </p>
 
-      <span className={styles.badge} data-status={disponibilidad}>
+      <span className={`badge ${badgeVariants[disponibilidad] ?? ''}`}>
         {availabilityOptions.find((option) => option.value === disponibilidad)?.label}
       </span>
 
@@ -26,7 +32,7 @@ function ProductInfo({ product }) {
       {aplicaciones?.length > 0 && (
         <ul className={styles.tags}>
           {aplicaciones.map((slug) => (
-            <li key={slug} className={styles.tag}>
+            <li key={slug} className="tag">
               {getLabel(applications, slug)}
             </li>
           ))}

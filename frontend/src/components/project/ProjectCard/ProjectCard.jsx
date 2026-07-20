@@ -10,7 +10,7 @@ function ProjectCard({ project }) {
   const vehiculoLabel = [marca, modelo].filter(Boolean).join(' ');
 
   return (
-    <article className={styles.card}>
+    <article className={`card card--interactive ${styles.card}`}>
       <div className={styles.imageWrapper}>
         {image ? <img src={image} alt={titulo} className={styles.image} /> : <LuImage size={32} className={styles.placeholderIcon} />}
       </div>

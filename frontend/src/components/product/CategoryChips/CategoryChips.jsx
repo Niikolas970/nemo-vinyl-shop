@@ -13,22 +13,15 @@ function CategoryChips({ items, allLabel = 'Todos', onChange }) {
     onChange?.(value);
   };
 
+  const chipClass = (value) => (active === value ? 'chip chip--active' : 'chip');
+
   return (
     <div className={styles.chips}>
-      <button
-        type="button"
-        className={active === null ? `${styles.chip} ${styles.active}` : styles.chip}
-        onClick={() => handleSelect(null)}
-      >
+      <button type="button" className={chipClass(null)} onClick={() => handleSelect(null)}>
         {allLabel}
       </button>
       {items.map((item) => (
-        <button
-          key={item.value}
-          type="button"
-          className={active === item.value ? `${styles.chip} ${styles.active}` : styles.chip}
-          onClick={() => handleSelect(item.value)}
-        >
+        <button key={item.value} type="button" className={chipClass(item.value)} onClick={() => handleSelect(item.value)}>
           {item.label}
         </button>
       ))}

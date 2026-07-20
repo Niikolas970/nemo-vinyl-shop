@@ -5,7 +5,7 @@ import styles from './Header.module.scss';
 
 function Header() {
   return (
-    <header className={styles.header}>
+    <header className={`glass ${styles.header}`}>
       <Container className={styles.inner}>
         <Link to="/" className={styles.brand}>
           Nemo Vinyl Art

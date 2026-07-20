@@ -4,25 +4,3 @@
   @include flex(row, center, flex-start, $space-xs);
   flex-wrap: wrap;
 }
-
-.chip {
-  padding: 0.55rem $space-md;
-  border-radius: $radius-full;
-  font-size: $fs-sm;
-  font-weight: $fw-medium;
-  color: $color-text-secondary;
-  background-color: $color-surface;
-  border: 1px solid $color-border;
-  transition: color $transition-fast, border-color $transition-fast, background-color $transition-fast;
-
-  &:hover {
-    color: $color-text-primary;
-    border-color: $color-silver;
-  }
-}
-
-.active {
-  color: $color-white-pure;
-  background-color: $color-brand-primary;
-  border-color: $color-brand-primary;
-}

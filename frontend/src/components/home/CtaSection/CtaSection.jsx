@@ -6,7 +6,7 @@ const WHATSAPP_QUOTE_URL = 'https://wa.me/573133439887';
 
 function CtaSection() {
   return (
-    <section className={styles.section}>
+    <section className="section section--dark">
       <Container className={styles.inner}>
         <h2 className={styles.title}>¿Listo para transformar tu proyecto?</h2>
         <p className={styles.subtitle}>Solicita una cotización sin compromiso. Te asesoramos para elegir el mejor material.</p>

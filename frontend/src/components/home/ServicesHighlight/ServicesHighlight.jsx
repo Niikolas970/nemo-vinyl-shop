@@ -15,7 +15,7 @@ const icons = {
 
 function ServicesHighlight() {
   return (
-    <section className={styles.section}>
+    <section className={`section ${styles.section}`}>
       <Container>
         <SectionTitle eyebrow="Materiales" title="Servicios destacados" align="center" />
         <ul className={styles.list}>

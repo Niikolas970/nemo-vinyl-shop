@@ -43,6 +43,14 @@
   margin: 0;
 }
 
+.description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: $fs-sm;
+}
+
 .price {
   font-weight: $fw-bold;
   color: $color-text-primary;

@@ -90,13 +90,19 @@
 // Animaciones de entrada. Las keyframes viven en styles/base/_global.scss.
 @mixin fade-in-up($duration: $duration-slower, $delay: 0ms) {
   opacity: 0;
-  animation: fadeInUp $duration ease forwards;
+  animation-name: global(fadeInUp);
+  animation-duration: $duration;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
   animation-delay: $delay;
 }
 
 @mixin fade-in($duration: $duration-slower, $delay: 0ms) {
   opacity: 0;
-  animation: fadeIn $duration ease forwards;
+  animation-name: global(fadeIn);
+  animation-duration: $duration;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
   animation-delay: $delay;
 }
 

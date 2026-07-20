@@ -8,12 +8,34 @@
 
 .inner {
   @include flex(row, center, space-between);
-  padding-block: $space-sm;
+  // Padding compensado para que el logo crezca sin alterar la altura total del header.
+  padding-block: 9px;
+
+  @include tablet {
+    padding-block: 11px;
+  }
+
+  @include mobile {
+    padding-block: 13px;
+  }
 }
 
 .brand {
-  font-size: $fs-md;
-  font-weight: $fw-extrabold;
-  letter-spacing: -0.01em;
-  color: $color-text-primary;
+  @include flex(row, center, flex-start);
+  line-height: 0;
+}
+
+.logo {
+  display: block;
+  height: 56px;
+  width: auto;
+  object-fit: contain;
+
+  @include tablet {
+    height: 48px;
+  }
+
+  @include mobile {
+    height: 43px;
+  }
 }

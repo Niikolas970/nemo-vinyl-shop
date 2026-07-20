@@ -1,4 +1,4 @@
-import { LuSparkles, LuWrench, LuUsers, LuShieldCheck, LuAward, LuMessageCircle } from 'react-icons/lu';
+import { LuSparkles, LuWrench, LuUsers, LuShieldCheck, LuAward, LuMessageCircle, LuTruck } from 'react-icons/lu';
 import Container from '@/components/common/Container/Container';
 import SectionTitle from '@/components/common/SectionTitle/SectionTitle';
 import FeatureCard from '@/components/common/FeatureCard/FeatureCard';
@@ -11,6 +11,7 @@ const icons = {
   shield: LuShieldCheck,
   award: LuAward,
   message: LuMessageCircle,
+  truck: LuTruck,
 };
 
 function WhyChooseUsSection() {

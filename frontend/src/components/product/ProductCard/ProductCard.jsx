@@ -7,7 +7,7 @@ import { formatPrice } from '@/utils/formatPrice';
 import styles from './ProductCard.module.scss';
 
 function ProductCard({ product }) {
-  const { slug, nombre, categoria, precioPorMetro, aplicaciones, imagenes } = product;
+  const { slug, nombre, categoria, descripcion, precioPorMetro, aplicaciones, imagenes } = product;
   const image = imagenes?.[0];
 
   return (
@@ -23,6 +23,7 @@ function ProductCard({ product }) {
       <div className={styles.body}>
         <span className={styles.category}>{getLabel(categories, categoria)}</span>
         <h3 className={styles.title}>{nombre}</h3>
+        {descripcion && <p className={styles.description}>{descripcion}</p>}
         <p className={styles.price}>
           {formatPrice(precioPorMetro)} <span className={styles.unit}>/ metro</span>
         </p>
@@ -38,7 +39,7 @@ function ProductCard({ product }) {
         )}
 
         <Link to={`/productos/${slug}`} className={styles.cta}>
-          Ver detalles
+          Ver producto
         </Link>
       </div>
     </article>

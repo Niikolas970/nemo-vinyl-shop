@@ -106,6 +106,24 @@ export const products = [
       { label: 'Laminado', value: 'UV protector' },
     ],
   },
+  {
+    id: '6',
+    slug: 'polarizado-solar',
+    nombre: 'Polarizado Solar',
+    categoria: 'polarizados',
+    descripcion: 'Control solar y privacidad para vidrios de carros, con distintos porcentajes de oscurecimiento.',
+    precioPorMetro: 35000,
+    aplicaciones: ['carros'],
+    imagenes: [],
+    mercadoLibre: null,
+    material: 'Poliéster con capa de control solar',
+    disponibilidad: 'disponible',
+    especificaciones: [
+      { label: 'Ancho', value: '1.52 m' },
+      { label: 'Garantía', value: '2 años' },
+      { label: 'Rechazo de calor', value: 'Hasta 80%' },
+    ],
+  },
 ];
 
 export const categories = [
@@ -113,6 +131,7 @@ export const categories = [
   { slug: 'vinilo-reflectivo', nombre: 'Vinilo Reflectivo' },
   { slug: 'vinilo-fotocromatico', nombre: 'Vinilo Fotocromático' },
   { slug: 'ppf', nombre: 'PPF' },
+  { slug: 'polarizados', nombre: 'Polarizados' },
   { slug: 'decoracion', nombre: 'Decoración de Espacios' },
   { slug: 'branding', nombre: 'Branding Empresarial' },
 ];

@@ -39,4 +39,10 @@ export const whyChooseUs = [
     titulo: 'Atención rápida por WhatsApp',
     descripcion: 'Respuesta ágil para resolver todas tus dudas.',
   },
+  {
+    id: 'envios',
+    icon: 'truck',
+    titulo: 'Envíos',
+    descripcion: 'Despachamos tu material a todo el país.',
+  },
 ];

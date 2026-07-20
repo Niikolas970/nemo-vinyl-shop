@@ -12,17 +12,17 @@ function Hero() {
     <section className={styles.hero}>
       <Container className={styles.inner}>
         <div className={styles.content}>
-          <h1 className={styles.title}>Personalización automotriz de nivel premium</h1>
+          <h1 className={styles.title}>Todo para personalizar tu vehículo.</h1>
           <p className={styles.subtitle}>
-            Vinilos, PPF y acabados de alta gama para motos, carros, empresas y hogar. Solicita una cotización sin
-            compromiso.
+            Vinilos, PPF, polarizados y accesorios premium — y si lo necesitas, también nos encargamos de la
+            instalación profesional.
           </p>
           <div className={styles.actions}>
             <Button as="a" href={WHATSAPP_QUOTE_URL} target="_blank" rel="noreferrer" variant="primary">
               Cotizar por WhatsApp
             </Button>
             <Button as={Link} to="/catalogo" variant="secondary">
-              Explorar catálogo <LuArrowRight />
+              Ver catálogo <LuArrowRight />
             </Button>
           </div>
         </div>

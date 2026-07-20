@@ -1,5 +1,9 @@
 /**
  * Modelo: { id, nombre, ciudad, comentario, calificacion (1-5), imagen? }
+ *
+ * ⚠️ CONTENIDO TEMPORAL: los testimonios de abajo son de ejemplo (no son
+ * clientes reales). Reemplazar por reseñas reales de clientes de Nemo Vinyl
+ * Art tan pronto estén disponibles, manteniendo el mismo modelo de datos.
  */
 export const testimonials = [
   {

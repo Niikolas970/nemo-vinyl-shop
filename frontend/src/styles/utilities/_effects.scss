@@ -24,8 +24,14 @@
   @include glass;
 }
 
+// No usa el mixin fade-in: este archivo es CSS global (no .module.scss),
+// donde el escape global() de fade-in no aplica y quedaría como valor inválido.
 .fade {
-  @include fade-in;
+  opacity: 0;
+  animation-name: fadeIn;
+  animation-duration: $duration-slower;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
 }
 
 .divider {

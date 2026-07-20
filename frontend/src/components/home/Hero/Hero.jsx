@@ -14,7 +14,8 @@ function Hero() {
         <div className={styles.content}>
           <h1 className={styles.title}>Personalización automotriz de nivel premium</h1>
           <p className={styles.subtitle}>
-            Vinilos, PPF y acabados de alta gama para motos, carros, empresas y hogar.
+            Vinilos, PPF y acabados de alta gama para motos, carros, empresas y hogar. Solicita una cotización sin
+            compromiso.
           </p>
           <div className={styles.actions}>
             <Button as="a" href={WHATSAPP_QUOTE_URL} target="_blank" rel="noreferrer" variant="primary">

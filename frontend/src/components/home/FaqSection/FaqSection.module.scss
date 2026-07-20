@@ -1,0 +1,9 @@
+@use '@/styles/abstracts' as *;
+
+.section {
+  @include section-spacing;
+}
+
+.container {
+  max-width: 42rem;
+}

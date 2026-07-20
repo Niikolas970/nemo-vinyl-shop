@@ -40,6 +40,11 @@
   }
 }
 
+.helper {
+  font-size: $fs-xs;
+  color: $color-text-secondary;
+}
+
 .buttons {
   @include flex(row, center, flex-start, $space-sm);
   flex-wrap: wrap;

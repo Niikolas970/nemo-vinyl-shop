@@ -9,7 +9,7 @@ function CtaSection() {
     <section className={styles.section}>
       <Container className={styles.inner}>
         <h2 className={styles.title}>¿Listo para transformar tu proyecto?</h2>
-        <p className={styles.subtitle}>Cotiza en minutos y recibe atención personalizada por WhatsApp.</p>
+        <p className={styles.subtitle}>Solicita una cotización sin compromiso. Te asesoramos para elegir el mejor material.</p>
         <Button as="a" href={WHATSAPP_QUOTE_URL} target="_blank" rel="noreferrer" variant="primary">
           Cotizar por WhatsApp
         </Button>

@@ -1,0 +1,28 @@
+@use '@/styles/abstracts' as *;
+
+.card {
+  @include hover-lift;
+  padding: $space-lg;
+  border-radius: $radius-lg;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+}
+
+.iconWrapper {
+  @include flex(row, center, center);
+  width: 52px;
+  height: 52px;
+  margin-bottom: $space-md;
+  border-radius: $radius-md;
+  background: linear-gradient(135deg, rgba($color-fucsia, 0.16), rgba($color-fucsia, 0.04));
+  color: $color-brand-primary;
+}
+
+.title {
+  margin-bottom: $space-xs;
+  font-size: $fs-md;
+}
+
+.description {
+  font-size: $fs-sm;
+}

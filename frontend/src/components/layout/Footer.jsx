@@ -1,14 +1,15 @@
 import { Link } from 'react-router-dom';
-import { LuInstagram, LuFacebook, LuMail, LuShoppingBag } from 'react-icons/lu';
+import { LuInstagram, LuFacebook, LuMail, LuShoppingBag, LuClock, LuMapPin } from 'react-icons/lu';
 import { FaWhatsapp } from 'react-icons/fa6';
 import Container from '@/components/common/Container/Container';
+import { businessInfo } from '@/data/businessInfo';
 import styles from './Footer.module.scss';
 
 const socialLinks = [
   { href: 'https://wa.me/573133439887', label: 'WhatsApp', icon: FaWhatsapp },
   { href: 'https://instagram.com', label: 'Instagram', icon: LuInstagram },
   { href: 'https://facebook.com', label: 'Facebook', icon: LuFacebook },
-  { href: 'mailto:contacto@nemovinylart.com', label: 'Correo', icon: LuMail },
+  { href: `mailto:${businessInfo.correo}`, label: 'Correo', icon: LuMail },
 ];
 
 function Footer() {
@@ -26,6 +27,18 @@ function Footer() {
           <Link to="/galeria">Trabajos</Link>
           <Link to="/contacto">Contacto</Link>
         </nav>
+
+        <div className={styles.info}>
+          <p className={styles.infoRow}>
+            <LuClock size={16} /> {businessInfo.horario}
+          </p>
+          <p className={styles.infoRow}>
+            <LuMapPin size={16} /> {businessInfo.ubicacion}
+          </p>
+          <p className={styles.infoRow}>
+            <LuMail size={16} /> {businessInfo.correo}
+          </p>
+        </div>
 
         <div className={styles.social}>
           {socialLinks.map(({ href, label, icon: Icon }) => (

@@ -1,0 +1,16 @@
+@use '@/styles/abstracts' as *;
+
+.section {
+  @include section-spacing;
+  background-color: $color-bone-alt;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-md;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}

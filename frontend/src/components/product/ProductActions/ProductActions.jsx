@@ -29,6 +29,8 @@ function ProductActions({ product }) {
         </div>
       </div>
 
+      <p className={styles.helper}>Solicita tu cotización sin compromiso. Te asesoramos para elegir el mejor material.</p>
+
       <div className={styles.buttons}>
         <Button
           as="a"
